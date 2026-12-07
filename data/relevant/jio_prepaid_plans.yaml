@@ -1,0 +1,147 @@
+source_url: "https://www.jio.com/selfcare/plans/mobility/prepaid-plans-list/"
+provider: "Jio"
+plan_type: "Prepaid"
+
+categories:
+  - Popular Plans
+  - Unlimited Plans
+  - Youth & Gaming
+  - Unlimited 5G upgrade
+  - Entertainment Plans
+  - Annual and long term plans
+  - TRAI Mandated Packs
+  - Data Packs
+  - 4G Feature Phone Addon
+  - International Roaming
+  - 4G Feature Phone Plan
+  - ISD
+  - In-Flight Packs
+  - IR Wi-Fi Calling
+  - Top-up Voucher
+  - JioLink
+  - JioSaavn Pro
+  - Value
+  - 5G Plans
+  - 365 days
+  - Netflix Plans
+
+sub_categories_plan_counts:
+  2_gb_per_day_plans: 16
+  2_5_gb_per_day_plans: 3
+  1_5_gb_per_day_plans: 7
+  3_gb_per_day_plans: 3
+  jio_freedom_plans: 1
+
+top_trending_plans:
+  - price_inr: 399
+    validity: "28 Days"
+    data: "Unlimited 4G and 5G Data"
+    network: "True 5G"
+    highlights:
+      - "+2 more benefits"
+
+  - price_inr: 200
+    validity: "28 Days"
+    data: "30 GB"
+    network: "True 5G"
+    tagline: "30GB+JIOHOTSTAR+PRIMEVIDEO"
+    highlights:
+      - "JioHotstar"
+      - "Prime Video"
+      - "+12 more OTT"
+
+  - price_inr: 349
+    validity: "28 Days"
+    data: "Unlimited 5G + 2 GB/Day"
+    network: "True 5G"
+    tagline: "5G + AI + JioHotstar"
+    highlights:
+      - "AI benefits"
+      - "JioHotstar"
+      - "+2 more OTT"
+
+  - price_inr: 3599
+    validity: "365 Days"
+    data: "Unlimited 5G + 2.5 GB/Day"
+    network: "True 5G"
+    tagline: "JUST ₹276/MO + BIG BENEFITS"
+    highlights:
+      - "+2 more OTT"
+
+  - price_inr: 3999
+    validity: "365 Days"
+    data: "Unlimited 4G and 5G Data"
+    network: "True 5G"
+    tagline: "UNLIMITED DATA 4G+5G AND OTTs"
+    highlights:
+      - "+2 more OTT"
+
+  - price_inr: 899
+    validity: "90 Days"
+    data: "Unlimited 5G + 2 GB/Day + 20 GB"
+    network: "True 5G"
+    tagline: "FREE JIOHOTSTAR + CANVA PRO LITE"
+    highlights:
+      - "JioHotstar"
+      - "Canva Pro Lite"
+      - "+2 more OTT"
+
+  - price_inr: 55
+    validity: "3 Days"
+    data: "3 GB"
+    network: "4G"
+    tagline: "3GB + 1000 LIVE TV CHANNELS"
+    highlights:
+      - "1000 Live TV Channels"
+
+  - price_inr: 111
+    validity: "28 Days"
+    data: "5 GB"
+    network: "4G"
+    tagline: "Flexi Youth and Gaming Pack"
+    highlights:
+      - "Youth & Gaming benefits"
+
+  - price_inr: 500
+    validity: "28 Days"
+    data: "Unlimited 5G + 2 GB/Day"
+    network: "True 5G"
+    tagline: "Mega Content Plan"
+    highlights:
+      - "+11 more OTT"
+
+  - price_inr: 999
+    validity: "98 Days"
+    data: "Unlimited 5G + 2 GB/Day"
+    network: "True 5G"
+    tagline: "FREE JIOHOTSTAR + CANVA PRO LITE"
+    highlights:
+      - "JioHotstar"
+      - "Canva Pro Lite"
+      - "+2 more OTT"
+
+  - price_inr: 450
+    validity: "36 Days"
+    data: "Unlimited 5G + 2 GB/Day"
+    network: "True 5G"
+    tagline: "FREE JIOHOTSTAR + CANVA PRO LITE"
+    highlights:
+      - "JioHotstar"
+      - "Canva Pro Lite"
+      - "+2 more OTT"
+
+  - price_inr: 149
+    validity: "30 Days"
+    data: "10 GB"
+    network: "4G"
+    tagline: "JioHotstar Data Pack"
+    highlights:
+      - "JioHotstar"
+
+  - price_inr: 50
+    validity: "28 Days"
+    data: "Unlimited Night Data"
+    network: "True 5G"
+    tagline: "Unlimited Night Data"
+    highlights:
+      - "Unlimited Night Data"
