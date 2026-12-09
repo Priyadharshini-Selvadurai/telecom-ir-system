@@ -1,0 +1,6 @@
+month,reliance_jio_million,bharti_airtel_million,vodafone_idea_million,bsnl_million,source
+2026-06,503.58,486.8,198.82,,TRAI data for June 2026 as reported by TelecomTalk and FoneArena
+2026-08,508.43,491.6,199.57,93.67,TRAI data for August 2026 as reported by TelecomTalk
+2026-09,511.14,494.29,200.12,94.3,TRAI Press Release 166/2026 (September column)
+2026-10,513.71,496.91,200.42,94.8,TRAI Press Release 166/2026
+# Wireless (mobile) subscribers per provider in 2026. Blank = not reported in the source used.

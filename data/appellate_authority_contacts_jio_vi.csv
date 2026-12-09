@@ -1,0 +1,31 @@
+provider,telecom_circle,appellate_authority_address,email,phone
+Reliance Jio,Himachal Pradesh,"Level 1792, 2nd Floor, Parking Block, Modern ISBT, Tutikandi, Shimla - 171004",appellate.hp@jio.com,18008893999
+Reliance Jio,UP - West,"2-7, Nishyam Kunj, Abhikarm Complex, Civil Lines, Meerut - 250003",appellate.upw@jio.com,18008893999
+Reliance Jio,Jammu & Kashmir,"Veer Tower, Marble Market, Mouza Deeli, Jammu - 180012",appellate.jk@jio.com,18008893999
+Reliance Jio,Uttarakhand,"2-7, Nishyam Kunj, Abhikarm Complex, Civil Lines, Meerut - 250003",appellate.upw@jio.com,18008893999
+Reliance Jio,West Bengal,"Godrej Waterside, Tower II, Sector-V, Saltlake City, Kolkata - 700091",appellate.wb@jio.com,18008893999
+Reliance Jio,Karnataka,"RMZ Icon Building, No. 51, Palace Cross Road, Bengaluru - 560052",appellate.kar@jio.com,18008893999
+Reliance Jio,Kerala,"Pukalakkattu Kariyattu Tower, Mamangalam, Palarivattom, Kochi - 682025",appellate.ker@jio.com,18008893999
+Reliance Jio,Kolkata,"Godrej Waterside, Tower II, Sector-V, Saltlake City, Kolkata - 700091",appellate.kol@jio.com,18008893999
+Reliance Jio,Maharashtra,"Downtown The City Centre, Off Karve Road, Erandwane, Pune - 411004",appellate.mah@jio.com,18008893999
+Reliance Jio,Madhya Pradesh,"Dhan Trident, Satya Sai Square, Vijay Nagar, Indore - 452010",appellate.mp@jio.com,18008893999
+Reliance Jio,Andhra Pradesh,"KBR Towers, M.G Road, Vijayawada - 520008",appellate.ap@jio.com,18008893999
+Reliance Jio,Chhattisgarh,"Dhan Trident, Satya Sai Square, Vijay Nagar, Indore - 452010",appellate.mp@jio.com,18008893999
+Reliance Jio,Telangana,"Lake Shore Towers, Rajbhavan Road, Somajiguda, Hyderabad - 500082",appellate.ap@jio.com,18008893999
+Reliance Jio,Mumbai,"Fortune Building, Bharat Nagar, Bandra-Kurla Complex, Mumbai - 400051",appellate.mum@jio.com,18008893999
+Reliance Jio,Assam,"Bijay Crescent, G.S. Road, Rukiminigaon, Guwahati - 781022",appellate.assam@jio.com,18008893999
+Reliance Jio,North East,"B. M. Tower, Near Fire Brigade, Shillong - 793014",appellate.NE@jio.com,18008893999
+Reliance Jio,Bihar,"B.D Complex, Rupaspur, Bailey Road, Patna - 801503",appellate.bih@jio.com,18008893999
+Reliance Jio,Odisha,"Fortune Tower, Chandrasekharpur, Bhubaneswar - 751023",appellate.ori@jio.com,18008893999
+Reliance Jio,Jharkhand,"Sandhya Tower, Puruliya Road, Ranchi - 834001",appellate.bih@jio.com,18008893999
+Reliance Jio,Punjab,"C-135, Industrial Area, Phase VIII, Mohali - 160071",appellate.pb@jio.com,18008893999
+Reliance Jio,Delhi NCR,"Unitech Commercial Tower-II, Greenwood City, Sector 45, Gurugram - 122003",appellate.del@jio.com,18008893999
+Reliance Jio,Rajasthan,"Anand Bhawan, Sansar Chandra Road, Jaipur - 302001",appellate.raj@jio.com,18008893999
+Reliance Jio,Gujarat,"Reliance Mart, Opp. Drive-in Cinema, Ahmedabad - 380054",appellate.guj@jio.com,18008893999
+Reliance Jio,Tamil Nadu,"Prestige Palladium Bayan, Greams Road, Chennai - 600006",appellate.tn@jio.com,18008893999
+Reliance Jio,Haryana,"B-93 Industrial Area, Phase 8, Mohali - 160071",appellate.har@jio.com,18008893999
+Reliance Jio,UP - East,"The Solitaire, Gomti Nagar, Lucknow - 226010",appellate.upe@jio.com,18008893999
+Vodafone Idea (Vi),Gujarat,"Vodafone Idea House, Corporate Road, Off S.G. Highway, Prahladnagar, Ahmedabad - 380015",appellate.Guj@vodafoneidea.com,7567860602
+Vodafone Idea (Vi),Mumbai,"Skyline Icon, Andheri Kurla Road, Marol Naka, Andheri East, Mumbai - 400059",appellate.mum@vodafoneidea.com,9820015713
+Vodafone Idea (Vi),Kerala,"VJ Tower, Vytilla PO, Ernakulam - 682019",appellate.ker@vodafoneidea.com,9946123456
+# Source: TRAI consumer grievance redressal listing, https://www.trai.gov.in/consumer-info/cgr/internet-service-providers (first page of the listing). An appellate authority hears appeals when a complaint to the provider's complaint centre is not resolved.
