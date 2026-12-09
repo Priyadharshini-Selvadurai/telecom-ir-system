@@ -1,5 +1,0 @@
-segment,urban_million,rural_million,urban_share,rural_share,teledensity_overall,teledensity_urban,teledensity_rural
-Wireless,770.16,555.36,58.10%,41.90%,92.50%,148.40%,60.76%
-Wireline,43.78,5.4,89.03%,10.97%,3.43%,8.44%,0.59%
-Total,813.94,560.75,59.21%,40.79%,95.93%,156.83%,61.35%
-# Source: TRAI Press Release No. 166/2026 (1 Dec 2026), Highlights of Telecom Subscription Data at the end of October 2026, https://trai.gov.in/sites/default/files/2026-12/PR_No166of2026.pdf. Teledensity figures include M2M connections; overall teledensity without M2M is 85.54%.
