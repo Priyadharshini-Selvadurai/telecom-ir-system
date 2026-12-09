@@ -337,14 +337,19 @@ with tabs[7]:
     st.subheader("Inferences and Discussion")
     st.markdown(f"""
 Current run: **{len(docs)} documents** from **{len({d.source for d in docs})} files**, pipeline `{cfg.label()}`.
+Bundled dataset: Airtel, Jio, BSNL and Vi plans, policies, TRAI regulations and statistics (`relevant`),
+networking / security documents (`tech-relevant`) and unrelated distractors (`irrelevant`), in PDF, Excel,
+Word, CSV, Markdown, YAML and text formats.
 Run the experiment tabs first; the numbers there back each statement below.
 
 1. **Which preprocessing improved retrieval?** Lowercasing and stop-word removal shrink the dictionary and
    remove noise terms (see *Preprocessing → effect table*); hyphen splitting lets `wi-fi`/`wi fi` queries match.
-   Normalization gave the largest recall gain (see *Stem vs Lemma*).
+   Normalization gave the largest recall gain (see *Stem vs Lemma*). The larger multi-provider collection
+   also holds many numeric tokens (prices, validity, clause numbers) that inflate the dictionary.
 2. **Stemming or lemmatization?** Decided by the MAP/P@k table in *Stem vs Lemma* (best this session:
    **{st.session_state.get('best_norm', 'run the comparison')}**). Policy documents are well-formed English,
-   so lemmatization avoids over-stemming while stemming gives a smaller index and higher recall.
+   so lemmatization avoids over-stemming while stemming gives a smaller index and higher recall. Terms shared
+   by `relevant` and `tech-relevant` files (network, data, security) make over-stemming costlier.
 3. **More accurate phrase index?** The **positional index** — it is exact; the biword index returns
    false positives for phrases of three or more words.
 4. **Faster tree?** See *BST vs B-Tree*: the B-Tree needs fewer comparisons and has a lower height, and is immune to
@@ -352,9 +357,11 @@ Run the experiment tabs first; the numbers there back each statement below.
 5. **Tolerance?** Wildcards (k-gram), spelling correction (k-gram + edit distance ≤ 2) handle most single-edit
    typos; Soundex is high recall but low precision. Multi-error or semantically different terms are not handled.
 6. **Limitations.** Page-level documents; PDF text extraction can break words/tables and scanned PDFs have no
-   text (no OCR); in-memory indexes; TF-IDF only (no semantic ranking); relevance judged at folder level;
-   English only; wildcard is not applied inside phrase queries.
+   text (no OCR); PDFs capped at 60 pages; spreadsheets/CSV/YAML are chunked by rows or lines, so plan tables
+   lose column context; in-memory indexes; TF-IDF only (no semantic ranking); relevance judged at folder level,
+   so `tech-relevant` pages that mention telecom terms count as non-relevant; English only; wildcard is not applied inside phrase queries.
 7. **Improvements.** OCR for scanned pages, BM25 / embedding-based re-ranking, disk-based B+-tree,
-   query expansion with telecom synonyms (tariff↔plan), proper relevance judgements, spell-check using
+   query expansion with telecom synonyms (tariff/plan), provider-aware filtering (Airtel/Jio/BSNL/Vi),
+   structure-aware parsing of tariff tables, proper relevance judgements, spell-check using
    corpus frequency + context, incremental indexing.
 """)

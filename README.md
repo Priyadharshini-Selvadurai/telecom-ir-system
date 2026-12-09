@@ -22,10 +22,18 @@ tests/test_ir.py       unit tests
 
 ## Dataset
 
-`data/` holds 20 files (PDF + Excel). PDFs are split per page and spreadsheets per 25 rows, giving
-**~500 documents** with default settings (≥ 50 required). The folder name is the category;
-`relevant/` (Airtel/Jio/BSNL policies, grievance, 5G comparison) is the ground truth for the
-stemming-vs-lemmatization evaluation. You can also upload your own PDF/Excel/Word/text files in the sidebar.
+`data/` holds **59 files** in three category folders (the folder name is the document category). PDFs are
+split per page (first 60 pages), spreadsheets per 25 rows, Word/text/Markdown/YAML/CSV files per chunk,
+giving **1,138 documents** with default settings (≥ 50 required).
+
+| Folder | Files | Documents | Content |
+|---|---|---|---|
+| `relevant/` | 44 | 730 | Telecom provider data: Airtel / Jio / BSNL / Vi company profiles, prepaid & postpaid plans and tariffs, privacy and data-protection policies, terms of service, consumer charters, grievance redressal and appellate-authority contacts, TRAI regulations (QoS, consumer protection, complaint redressal, spam/UCC), TRAI Oct-2026 subscriber, broadband, teledensity, 5G/FWA statistics, Airtel-vs-Jio 5G comparison |
+| `tech-relevant/` | 10 | 246 | Related technology: networking/TCP-IP, Wi-Fi, fibre optics, network security, MFA, email attacks, Android permissions, smartphone power use, UPI brand guidelines |
+| `irrelevant/` | 5 | 162 | Distractors: human anatomy, vehicle manual, cuisines, corn profitability, travel expense planner |
+
+Formats: PDF, Excel (`.xlsx`), Word (`.docx`), CSV, Markdown, YAML and plain text. `relevant/` is the ground truth for the
+stemming-vs-lemmatization evaluation. You can also upload your own files in the sidebar.
 
 ## Install
 
@@ -57,7 +65,7 @@ Run tests: `python -m pytest tests`
 | Stem vs Lemma | P@k / MAP comparison and conclusion (B) |
 | Inference | written discussion for all seven questions (G) |
 
-## Sample results (default settings, 496 documents)
+## Sample results (earlier run on a 496-document collection — re-run in the app for the current 1,138-document dataset)
 
 | Normalizer | Vocabulary | P@10 | MAP@10 |
 |---|---|---|---|
